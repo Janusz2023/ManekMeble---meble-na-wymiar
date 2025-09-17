@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ManekMeble — Meble na wymiar</title>
+  <meta name="description" content="ManekMeble — meble na wymiar, projektowanie i montaż. Skontaktuj się: kontakt@manekmeble.pl, tel. +48 600 000 000">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo="> 
+  <style>
+    :root{--accent:#2b7a78;--muted:#666;--bg:#f7f7f8}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;line-height:1.6;color:#111}
+
+    /* Animowane tło */
+    body::before{
+      content:"";
+      position:fixed;
+      top:0;left:0;width:100%;height:100%;
+      background:url('https://sdmntprpolandcentral.oaiusercontent.com/files/00000000-d700-620a-b4b2-92da87239ff6/raw?se=2025-09-16T20%3A00%3A23Z&sp=r&sv=2024-08-04&sr=b&scid=7e7d155c-cd45-59ec-a866-97aa3585f010&skoid=76024c37-11e2-4c92-aa07-7e519fbe2d0f&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-09-16T16%3A11%3A44Z&ske=2025-09-17T16%3A11%3A44Z&sks=b&skv=2024-08-04&sig=8dsQjvQ63SxmhuWbNO429s7y/UhpbG8rkBsNXKFbjHk%3D') center/cover no-repeat;
+      z-index:-3;
+      animation: zoom 30s infinite alternate ease-in-out;
+    }
+    body::after{
+      content:"";
+      position:fixed;
+      top:0;left:0;width:100%;height:100%;
+      background:rgba(255,255,255,0.85);
+      z-index:-2;
+    }
+    @keyframes zoom{
+      from{transform:scale(1)}
+      to{transform:scale(0.98)}
+    }
+
+    
+
+    header{background:linear-gradient(90deg,#ffffffcc, #f0f6f6cc);padding:28px 20px;border-bottom:1px solid #e6e6e6}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav{margin-left:auto}
+    nav a{margin-left:14px;text-decoration:none;color:var(--muted);font-weight:600}
+
+    .hero{display:flex;flex-wrap:wrap;gap:18px;align-items:center;padding:36px 0}
+    .hero .text{flex:1;min-width:260px}
+    .hero h1{margin:0;font-size:32px}
+    .cta{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-size:16px}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin:28px 0}
+    .card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(20,20,20,0.06)}
+    .card img{width:100%;height:260px;object-fit:cover;border-radius:10px}
+    .card h3{margin:14px 0 6px;font-size:20px}
+    .card p{margin:0;color:var(--muted)}
+
+    .contact{display:grid;grid-template-columns:1fr 360px;gap:24px;margin:36px 0}
+    .contact .details{background:#fff;padding:22px;border-radius:12px}
+    .contact .form{background:#fff;padding:22px;border-radius:12px}
+    .contact label{display:block;margin:10px 0 6px;font-weight:600}
+    .contact input,.contact textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd}
+    .contact button{margin-top:14px;padding:12px 18px;border-radius:10px;background:var(--accent);color:#fff;border:0;font-size:15px}
+
+    footer{padding:18px 0;color:var(--muted);text-align:center}
+
+    @media (max-width:720px){
+      .contact{grid-template-columns:1fr}
+      .brand{gap:10px}
+      .background-text{font-size:42px}
+    }
+  </style>
+</head>
+<body>
+  <div class="background-text">Nowoczesne Meble Manka</div>
+
+  <header>
+    <div class="container brand">
+      <div class="logo">MM</div>
+      <div>
+        <div style="font-weight:700">ManekMeble</div>
+        <div style="font-size:13px;color:var(--muted)">Meble na wymiar • Projektowanie • Montaż</div>
+      </div>
+      <nav>
+        <a href="#oferta">Oferta</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="text">
+        <h1>ManekMeble — piękne i funkcjonalne meble na wymiar</h1>
+        <p style="color:var(--muted);">Projektujemy i montujemy meble kuchenne, szafy, biura i zabudowy. Pracujemy z naturalnym drewnem i nowoczesnymi materiałami.</p>
+        <a class="cta" href="#kontakt">Skontaktuj się</a>
+      </div>
+      <div style="min-width:280px;flex:0 1 400px">
+        <img src="https://images.unsplash.com/photo-1598300058509-002b2f6b6b3d?q=80&w=1600&auto=format&fit=crop&crop=faces" alt="meble" style="width:100%;height:280px;object-fit:cover;border-radius:12px;box-shadow:0 8px 20px rgba(10,10,10,0.08)">
+      </div>
+    </section>
+
+    <section id="oferta">
+      <h2>Oferta</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="" alt="Kuchnie">
+          <h3>Meble kuchenne</h3>
+          <p>Projekt, wykonanie i montaż kuchni na wymiar — dopasowane do Twojego stylu i budżetu.</p>
+        </div>
+        <div class="card">
+          <img src="https://www.superszafy.pl/wp-content/uploads/2023/08/jedna-duza-szafa-dla-calej-rodziny-czy-to-rozwiazanie-sie-sprawdza.jpg" alt="Szafy">
+          <h3>Szafy i zabudowy</h3>
+          <p>Praktyczne szafy wnękowe i wielofunkcyjne rozwiązania do przechowywania.</p>
+        </div>
+        <div class="card">
+          <img src="https://sl-ab.com/wp-content/uploads/2024/01/SLAB-studio-architektoniczne-architektura-wnetrz-projekt-nowe-biura-zarzadu-nowoczesne-biuro-7.jpg" alt="Biuro">
+          <h3>Meble biurowe</h3>
+          <p>Ergonomiczne biurka i meble do przestrzeni pracy — estetyka i wygoda.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <h2>Galeria</h2>
+      <div class="grid">
+        <div class="card"><img src="https://img.shmbk.pl/rimgsph/71822_9b714721-f8bf-45e4-ad43-373367b91635_crop_500_350_kuchnia-czern-i-drewno-skawina-kuchnia-styl-nowoczesny.jpg" alt="gal1"><h3>Nowoczesna kuchnia</h3></div>
+        <div class="card"><img src="https://www.decormarket.pl/img/products/87/22/1.jpg?v=1727252038" alt="gal2"><h3>Zabudowa do salonu</h3></div>
+        <div class="card"><img src="https://24naszemeble.pl/pol_pl_Szafa-z-lustrem-Tipler-220-cm-dab-artisan-antracyt-nowoczesny-design-ozdobne-lamele-na-drzwiach-szafy-uchwyty-krawedziowe-9944_5.jpg" alt="gal3"><h3>Szafa wnękowa</h3></div>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <div class="contact">
+        <div class="details">
+          <h3>ManekMeble</h3>
+          <p style="margin:6px 0;color:var(--muted)">Chcesz wycenę lub projekt? Skontaktuj się z nami:</p>
+          <p><strong>Telefon:</strong> +48 573-860-900</p>
+          <p><strong>Email:</strong> manekmeble@wp.pl</p>
+          <p><strong>Godziny pracy:</strong> Pon–Pt Jak wstaniemy to wstaniemy </p>
+          <div style="margin-top:10px">
+            <a href="mailto:manekmeble@gmailcom" style="text-decoration:none;padding:8px 12px;border-radius:8px;border:1px solid #ddd">Napisz email</a>
+            <a href="tel:+48 573-860-900" style="text-decoration:none;padding:8px 12px;border-radius:8px;border:1px solid #ddd;margin-left:8px">Zadzwoń</a>
+          </div>
+        </div>
+
+        <div class="form">
+            <<form
+            action="https://formspree.io/f/mkgvlokg"
+            method="POST"
+          >
+            <label>
+              Your email:
+              <input type="email" name="email">
+            </label>
+            <label>
+              Your message:
+              <textarea name="message"></textarea>
+            </label>
+            <!-- your other form fields go here -->
+            <button type="submit">Send</button>
+          </form>
+            <label for="name">Imię i nazwisko</label>
+            <input id="name" name="name" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+            <label for="msg">Wiadomość</label>
+            <textarea id="msg" name="message" rows="5" required></textarea>
+            <button type="submit">Wyślij wiadomość</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">© <span id="year"></span> ManekMeble — Wszelkie prawa zastrzeżone.</div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
